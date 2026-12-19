@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1626; height: 100%; }
+body { display: grid; place-items: center; font-family: "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+#stage { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+#sky { width: 100%; height: 100%; display: block; background: #87b7dd; cursor: crosshair; }
+#fallback { position: absolute; inset: auto 24px 24px 24px; color: #fff; background: rgba(8, 20, 38, 0.82); border: 1px solid rgba(255,255,255,0.35); border-radius: 14px; padding: 14px 18px; pointer-events: none; }
+#fallback h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: 0.04em; }
+#fallback p { margin: 4px 0; font-size: 15px; line-height: 1.45; }
+body.playing #fallback { display: none; }
